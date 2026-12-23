@@ -2,6 +2,8 @@
 
 Concepto web cinematográfico inspirado en **Avengers: Doomsday**. Una experiencia visual con una portada animada, un mosaico dinámico de personajes y una atmósfera de energía verde inspirada en Doctor Doom.
 
+[Ver demo en vivo](https://hero-doomsday.netlify.app)
+
 ![Vista previa del proyecto](docs/preview.webp)
 
 ## Características
