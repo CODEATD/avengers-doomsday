@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080e0c">
+  <meta name="description" content="Una experiencia visual inspirada en Vengadores: Doomsday.">
+  <title>Vengadores: Doomsday</title>
+  <script src="assets/js/intro-start.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/js/script.js" defer></script>
+  <script src="assets/js/grid.js" defer></script>
+  <script src="assets/js/intro.js" defer></script>
+</head>
+<body>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-brand brand">
+      <img src="assets/images/logos/marvel.svg" alt="" width="204" height="84" class="intro-marvel">
+      <span class="intro-studios">STUDIOS</span>
+    </div>
+    <div class="intro-line"></div>
+  </div>
+  <div class="landing" id="inicio">
+    <div class="atmosphere" aria-hidden="true"></div>
+    <header class="header">
+      <a class="brand" href="#inicio" aria-label="Marvel Studios, inicio">
+        <img src="assets/images/logos/marvel.svg" alt="Marvel" width="204" height="84">
+        <span>STUDIOS</span>
+      </a>
+      <nav id="navigation" class="navigation" aria-label="Principal">
+        <a href="#" aria-current="page">Inicio</a>
+        <a href="#">La película</a>
+        <a href="#">Personajes</a>
+        <a href="#">Galería</a>
+      </nav>
+      <div class="header-links">
+        <a href="https://github.com/CODEATD" aria-label="GitHub de CODE ATD" target="_blank" rel="noopener noreferrer"><img class="icon" src="assets/icons/github-line.svg" alt="" width="24" height="24"></a>
+        <a href="https://codeatd.dev" aria-label="Web de CODE ATD" target="_blank" rel="noopener noreferrer"><img class="icon" src="assets/icons/global-line.svg" alt="" width="24" height="24"></a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation"><img class="icon" src="assets/icons/menu-line.svg" alt="" width="24" height="24"></button>
+      </div>
+    </header>
+
+    <main class="hero" aria-labelledby="movie-title">
+      <div class="artwork" role="img" aria-label="Mosaico animado de los personajes de Vengadores: Doomsday">
+        <div class="artwork-inner">
+          <div class="portraits" id="collage"></div>
+          <div class="sparks" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <h1 class="movie-title reveal" id="movie-title">
+          <span class="logo-reveal">
+            <img class="logo-base" src="assets/images/logos/doomsday-logo.webp" srcset="assets/images/logos/doomsday-logo-small.webp 720w, assets/images/logos/doomsday-logo.webp 1440w" sizes="(max-width: 740px) 88vw, (max-width: 950px) 51vw, 43vw" width="1440" height="447" alt="Vengadores: Doomsday" decoding="async" fetchpriority="high">
+            <img class="logo-light" src="assets/images/logos/doomsday-logo-light.webp" srcset="assets/images/logos/doomsday-logo-light-small.webp 720w, assets/images/logos/doomsday-logo-light.webp 1440w" sizes="(max-width: 740px) 88vw, (max-width: 950px) 51vw, 43vw" width="1440" height="447" alt="" aria-hidden="true" decoding="async">
+          </span>
+        </h1>
+        <p class="description reveal">Las fronteras del multiverso se desvanecen. Ante la amenaza de Doctor Doom, los héroes de distintas realidades deberán unirse para defender el destino de todos los mundos.</p>
+        <div class="hero-actions reveal">
+          <a class="primary-button" href="#">Explorar galería <img class="icon" src="assets/icons/arrow-right-line.svg" alt="" width="20" height="20"></a>
+          <a class="text-button" href="#">La película <img class="icon" src="assets/icons/arrow-right-up-line.svg" alt="" width="20" height="20"></a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="scene-controls" role="group" aria-label="Animación del mosaico"></div>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
