@@ -38,6 +38,7 @@ button:hover,a:hover {color:var(--mint)}
 .reveal {animation:rise .85s var(--delay) both}
 @keyframes rise {from {opacity:0;transform:translateY(18px)}}
 .hero-bottom {bottom:5vh;justify-content:flex-end}
+body:has(#nl-badge-frame) .hero-bottom {bottom:max(5vh,76px)}
 .scene-controls {gap:24px}
 .scene-controls button {display:flex;align-items:center;gap:8px}
 .scene-controls .icon {width:18px;height:18px}
